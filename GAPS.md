@@ -25,7 +25,7 @@ Put $Y_j=|E\cap[j,j+3]|$ and $e(d)=(4-d)(5-d)$ for integers $`1\le d\lt 4`$, zer
 
 ```math
 \sum_i e(d_i)\ \ge\ 2\sum_{h=1}^3(4-h)P_S(h)
-\ \ge\ \frac14\sum_{j\in\mathbb Z}Y_j(Y_j-1). \tag{1}
+\ \ge\ \frac14\sum_{j\in\mathbb Z}Y_j(Y_j-1). \qquad\text{(1)}
 ```
 
 For the first inequality charge each pair to its left endpoint $s_i$: at most one sum lies at each distance $h\ge d_i$, and $`2\sum_{h=d_i}^3(4-h)=e(d_i)`$ with empty sums zero. For the second, a pair of differences at distance $h$ belongs to $4-h$ windows if $1\le h\le3$, and each window counts both orders.
@@ -33,7 +33,7 @@ For the first inequality charge each pair to its left endpoint $s_i$: at most on
 Fix radii $`(b_1,b_2,b_3)=(814,390,93)/1000`$. Since $Y_j$ is integral, its falling factorial is the sum of the positive parts of $2(Y_j-\ell)$ for $1\le\ell\le3$. In particular
 
 ```math
-Y_j(Y_j-1)\ge 2\sum_{\ell=1}^3 (Y_j-\ell)\mathbf1_{|j|\le b_\ell D}. \tag{2}
+Y_j(Y_j-1)\ge 2\sum_{\ell=1}^3 (Y_j-\ell)\mathbf1_{|j|\le b_\ell D}. \qquad\text{(2)}
 ```
 
 ## 2. Passage to a density on the unit interval
@@ -51,7 +51,7 @@ n^{-2}\sum_{|j|\le bD}Y_j\longrightarrow4F(b).
 Each of the four fixed shifts of the interval sees the same limiting mass; the omitted zero differences cost $1/n$ per shift and the boundaries have zero limiting mass. Combining (1) and (2) divides the sum of the selected $Y_j-\ell$ by $2t$. There are $2\lfloor b_\ell D\rfloor+1$ selected indices for each $\ell$. Using $2t/n^2\to1$ yields
 
 ```math
-\liminf\frac1t\sum_i e(d_i)\ \ge\ 4\sum_{\ell=1}^3 F(b_\ell)-2\kappa\sum_{\ell=1}^3\ell b_\ell. \tag{3}
+\liminf\frac1t\sum_i e(d_i)\ \ge\ 4\sum_{\ell=1}^3 F(b_\ell)-2\kappa\sum_{\ell=1}^3\ell b_\ell. \qquad\text{(3)}
 ```
 
 ## 3. Dual inequality and Schur test
@@ -66,13 +66,13 @@ For $d\ge4$ use the term $j=d$. For $`d\lt 4`$ use $j=4$, leaving $(4-d)(2H-4-d)
 
 ```math
 Q\ge R\kappa-\iint_{[0,1]^2}\left(K(x+y)-4\sum_{\ell=1}^3\mathbf1_{|x-y|\le b_\ell}\right)f(x)f(y)\,dx\,dy,
-\qquad R=4\int_0^2H-2\sum_{\ell=1}^3\ell b_\ell. \tag{4}
+\qquad R=4\int_0^2H-2\sum_{\ell=1}^3\ell b_\ell. \qquad\text{(4)}
 ```
 
 Set $C=30.14$. Add $C$ inside the parentheses in (4) to define the symmetric kernel $M(x,y)$. It is nonnegative since $K\ge20$. It suffices to find a continuous $W>0$ such that
 
 ```math
-\int_0^1 M(x,y)W(y)\,dy\le R W(x) \qquad(0\le x\le1). \tag{5}
+\int_0^1 M(x,y)W(y)\,dy\le R W(x) \qquad(0\le x\le1). \qquad\text{(5)}
 ```
 
 Indeed $2f(x)f(y)\le f(x)^2 W(y)/W(x)+ f(y)^2 W(x)/W(y)$. Integration against $M$ gives $\iint Mff\le R\int f^2\le R\kappa$, since $R>0$. Substitute into (4) and use $\int f=1$ to get $Q\ge C$.
