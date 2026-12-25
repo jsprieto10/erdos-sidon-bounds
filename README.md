@@ -14,9 +14,9 @@ The proof uses a four-site count of short differences and a weighted integral in
 
 If each distance from 1 through $N$ occurs exactly once in a finite integer set of diameter $D$, then
 
-$$
+```math
 D+N+1>0.962991\,[N(N+1)(N+2)]^{2/5}.
-$$
+```
 
 [Bitmatico](https://erdosproblemaday.com/submission/vg7uqx) proved 0.9616 and anticipated the improved constant numerically. We prove the sharp auxiliary variational inequality, not sharpness of the ruler bound. If differences stay unique through the short extra range specified in the note (in particular for Sidon sets), [Johnson's Fourier test](https://github.com/alchemist2014/left-to-solve-research/blob/a4791c86ce44ba723fb17c501622f55bb21dd598/additive/unique-sums-and-sidon-sets/differences/differences.pdf) gives, in combination with that inequality, $D\ge(0.965571-o(1))N^{6/5}$. This does not improve the known order of the infinitely-often lower bound for the original infinite problem.
 
