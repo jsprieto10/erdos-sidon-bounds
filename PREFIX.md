@@ -26,7 +26,7 @@ Let $u$ be a nonzero nonnegative function in $H^1_0(0,T)$ (square-integrable wea
 
 ```math
 \frac{ET^{5/2}}{m\sqrt Q}\ge C_*:=\max_{0\lt s\lt \pi^2}2\sqrt{s/S(s)},\qquad
- S(s)=\frac{\tan(\sqrt s/2)/(\sqrt s/2)-1}{s}. \tag{1}
+ S(s)=\frac{\tan(\sqrt s/2)/(\sqrt s/2)-1}{s}. \qquad\text{(1)}
 ```
 
 This constant is optimal. Scale to $T=1$: replacing $u$ by $u(Tx)$ gives energy $TE$, squared norm $Q/T$ and mass $m/T$. By the Dirichlet Poincaré inequality the bilinear form $B_s(v,w)=\int v'w'-s\int vw$ is positive definite. The function
@@ -46,7 +46,7 @@ An exact rational lower bound is $`C_*>10.920367`$. Set $s=49527/10000$ and $z^2
 Put $w_i=i(N+1-i)/2$ for $0\le i\le N+1$, zero elsewhere, and $`S_0=\sum_iw_i=J/12`$. The identity $`2w_i-w_{i+1}-w_{i-1}=1`$ for $1\le i\le N$ gives $`\sum_i(w_i-w_{i-1})^2=S_0`$ by summation by parts. For any $v$ supported on $N+1$ consecutive integers,
 
 ```math
-\sum_j\left(\sum_{b\in B}v_{j-b}\right)^2=(\sum v_i)^2+(k-1)\sum v_i^2. \tag{2}
+\sum_j\left(\sum_{b\in B}v_{j-b}\right)^2=(\sum v_i)^2+(k-1)\sum v_i^2. \qquad\text{(2)}
 ```
 
 Indeed off the diagonal each nonzero displacement within the support occurs once, and displacement zero occurs $k$ times.
